@@ -5,3 +5,6 @@ We are building an Automation Tool based on Selenium framework for use in Mac an
 This tool is in beta phase and we will release the full source code once its in right shape.For now we will be releasing builds for our beta testers to try.
 
 We will receive constant feedback , fix the issues and release the build.
+
+
+**https://github.com/christian-bromann/awesome-selenium**
